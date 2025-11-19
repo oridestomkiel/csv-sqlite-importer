@@ -1,0 +1,39 @@
+# Binários
+/bin/
+/csv-importer
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Test binaries
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+vendor/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
